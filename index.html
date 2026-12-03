@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Graziela Lavorato Lima | Ortodontia e Invisalign em Porto Velho/RO</title>
+<meta name="description" content="Ortodontia e Invisalign em Porto Velho/RO. Alinhadores, clareamento e escaneamento digital iTero, com 23 anos de consultório. Agende sua avaliação pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brown:#6d5346;
+  --brown-deep:#4a362c;
+  --brown-soft:#8a6f5e;
+  --gold:#c9a87c;
+  --gold-soft:#dcc39a;
+  --ivory:#faf6ef;
+  --ivory-2:#f1e8d8;
+  --ink:#2b211b;
+  --muted:#6b5d52;
+  --line:rgba(109,83,70,.16);
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;font-size:16px}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.15;color:var(--brown)}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px}
+h2 em,h1 em{font-style:italic;color:var(--gold);font-weight:500}
+section{padding:88px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.lead{color:var(--muted);font-size:1.06rem;max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#1faa55;color:#fff;font-weight:700;font-size:1rem;padding:15px 28px;border-radius:999px;transition:.25s;box-shadow:0 10px 24px rgba(31,170,85,.28)}
+.btn:hover{background:#178a44;transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.ghost{background:transparent;color:var(--brown);border:1.5px solid var(--brown);box-shadow:none}
+.btn.ghost:hover{background:var(--brown);color:#fff}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand .mono{width:46px;height:46px;border-radius:12px;background:var(--brown);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;letter-spacing:.02em}
+.brand .bname{font-family:'Cormorant Garamond',serif;font-size:1.18rem;font-weight:700;color:var(--brown);line-height:1.1}
+.brand .bsub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+nav.main{display:flex;gap:30px;font-size:.94rem;font-weight:600;color:var(--brown)}
+nav.main a:hover{color:var(--gold)}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--brown);color:#fff;padding:11px 20px;border-radius:999px;font-weight:700;font-size:.92rem;transition:.25s}
+.header-cta:hover{background:var(--brown-soft)}
+.header-cta svg{width:17px;height:17px}
+@media(max-width:860px){nav.main{display:none}}
+/* Hero */
+.hero{background:linear-gradient(160deg,var(--brown-deep) 0%,var(--brown) 55%,var(--brown-soft) 100%);color:#fff;padding:96px 0 84px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;border:1px solid rgba(201,168,124,.35);border-radius:50%}
+.hero::before{content:"";position:absolute;right:-60px;top:-60px;width:300px;height:300px;border:1px solid rgba(201,168,124,.22);border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;position:relative;z-index:2}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero h1{color:#fff;font-size:clamp(2.4rem,5.2vw,3.9rem);max-width:780px;margin-bottom:20px}
+.hero h1 em{color:var(--gold-soft)}
+.hero .sub{font-size:1.22rem;font-weight:700;color:#fff;max-width:620px;margin-bottom:12px}
+.hero p{color:rgba(255,255,255,.78);max-width:580px;margin-bottom:32px;font-weight:300;font-size:1.05rem}
+.hero .micro{margin-top:14px;font-size:.86rem;color:rgba(255,255,255,.65)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px;position:relative;z-index:2}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(220,195,154,.5);color:#fff;font-size:.86rem;font-weight:600;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.05)}
+.pill svg{width:15px;height:15px;stroke:var(--gold-soft)}
+.logo-tile{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.30);outline:1px solid rgba(220,195,154,.4);max-width:360px;margin:0 auto;width:100%}
+.logo-tile img{width:100%;height:auto}
+.logo-cap{text-align:center;margin-top:14px;font-size:.86rem;color:rgba(255,255,255,.72);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+/* Dor */
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+@media(max-width:860px){.dor-grid{grid-template-columns:1fr}}
+.dor-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:.25s}
+.dor-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(109,83,70,.10)}
+.dor-card .ic{width:50px;height:50px;border-radius:14px;background:var(--ivory-2);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.dor-card .ic svg{width:25px;height:25px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.dor-card h3{font-size:1.22rem;margin-bottom:8px}
+.dor-card p{color:var(--muted);font-size:.95rem}
+.center-cta{text-align:center;margin-top:44px}
+/* Serviços */
+.servicos{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area-row{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:26px;padding:38px 0;border-bottom:1px solid var(--line);align-items:start}
+.area-row:last-child{border-bottom:none}
+@media(max-width:860px){.area-row{grid-template-columns:1fr;gap:10px}}
+.area-num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:500;color:var(--gold);line-height:1}
+.area-row h3{font-size:1.55rem}
+.area-row .desc{color:var(--muted);font-size:.97rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:.8rem;font-weight:600;background:var(--ivory-2);color:var(--brown);padding:6px 13px;border-radius:999px;border:1px solid var(--line)}
+/* Campanha */
+.campanha{background:var(--brown);color:#fff;text-align:center}
+.campanha h2{color:#fff}
+.campanha .lead{color:rgba(255,255,255,.72);margin:0 auto 30px;text-align:center}
+.campanha .quote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,3.4vw,2.4rem);font-style:italic;font-weight:500;color:var(--gold-soft);max-width:760px;margin:0 auto 12px;line-height:1.3}
+.campanha .qsub{color:rgba(255,255,255,.72);font-size:.95rem;max-width:560px;margin:0 auto 32px}
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+@media(max-width:900px){.sobre-grid{grid-template-columns:1fr;gap:40px}}
+.photo-zone{position:relative;max-width:430px;margin:0 auto;width:100%}
+.arch{border-radius:999px 999px var(--radius) var(--radius);overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(109,83,70,.20);outline:1px solid var(--line)}
+.arch img{width:100%;height:auto}
+.float-card{position:absolute;right:-16px;bottom:34px;background:var(--brown);color:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 18px 36px rgba(74,54,44,.35);display:flex;align-items:center;gap:13px}
+.float-card .big{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700;color:var(--gold-soft);line-height:1}
+.float-card .small{font-size:.78rem;color:rgba(255,255,255,.82);line-height:1.35}
+.sobre-txt p{color:var(--muted);margin-bottom:16px}
+.sobre-txt p strong{color:var(--brown)}
+.checks{margin:22px 0 30px;display:grid;gap:12px}
+.checks li{list-style:none;display:flex;gap:11px;align-items:flex-start;font-size:.97rem}
+.checks svg{width:19px;height:19px;flex:none;stroke:var(--gold);fill:none;stroke-width:2;margin-top:3px}
+/* Diferenciais */
+.dif{background:var(--brown);color:#fff}
+.dif h2{color:#fff}
+.dif .lead{color:rgba(255,255,255,.72)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px}
+@media(max-width:980px){.dif-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.dif-grid{grid-template-columns:1fr}}
+.dif-card{border:1px solid rgba(220,195,154,.35);border-radius:var(--radius);padding:28px 24px;background:rgba(255,255,255,.04)}
+.dif-card .ic{margin-bottom:16px}
+.dif-card .ic svg{width:28px;height:28px;stroke:var(--gold-soft);fill:none;stroke-width:1.4}
+.dif-card h3{color:#fff;font-size:1.15rem;margin-bottom:8px}
+.dif-card p{font-size:.92rem;color:rgba(255,255,255,.72)}
+/* Como funciona */
+.passos-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:46px}
+@media(max-width:980px){.passos-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.passos-grid{grid-template-columns:1fr}}
+.passo{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 22px}
+.passo .num{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:600;color:var(--gold);line-height:1;margin-bottom:12px}
+.passo h3{font-size:1.12rem;margin-bottom:8px}
+.passo p{color:var(--muted);font-size:.92rem}
+/* CTA final */
+.cta-final{text-align:center}
+.cta-final h2{max-width:680px;margin:0 auto 14px}
+.cta-final .lead{margin:0 auto 30px;text-align:center}
+/* Contato */
+.contato{background:#fff;border-top:1px solid var(--line)}
+.cont-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:44px}
+@media(max-width:900px){.cont-grid{grid-template-columns:1fr;gap:40px}}
+.info-item{display:flex;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.info-item:first-child{padding-top:0}
+.info-item .ic{width:46px;height:46px;flex:none;border-radius:12px;background:var(--ivory-2);display:flex;align-items:center;justify-content:center}
+.info-item .ic svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.info-item h4{font-size:1rem;color:var(--brown);margin-bottom:4px}
+.info-item p,.info-item a{color:var(--muted);font-size:.95rem}
+.info-item a:hover{color:var(--brown)}
+form{background:var(--ivory);border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px}
+form h3{font-size:1.4rem;margin-bottom:6px}
+form .fsub{color:var(--muted);font-size:.93rem;margin-bottom:24px}
+form label{display:block;font-size:.86rem;font-weight:700;color:var(--brown);margin-bottom:6px}
+form input,form select,form textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;font-family:inherit;font-size:.96rem;color:var(--ink);background:#fff;margin-bottom:18px;outline:none}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--gold)}
+form textarea{min-height:110px;resize:vertical}
+form .btn{width:100%;justify-content:center;border:none;cursor:pointer;font-family:inherit}
+.fnote{margin-top:16px;font-size:.84rem;color:var(--muted);text-align:center}
+/* Footer */
+footer{background:var(--brown-deep);color:rgba(255,255,255,.72);padding:56px 0 34px}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px}
+@media(max-width:860px){footer .fgrid{grid-template-columns:1fr}}
+footer .fname{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:#fff;margin-bottom:10px}
+footer p{font-size:.92rem;max-width:340px}
+footer h5{color:var(--gold-soft);font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+footer .fcol a,footer .fcol span{display:block;font-size:.93rem;margin-bottom:10px}
+footer .fcol a:hover{color:#fff}
+.fbase{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.84rem}
+/* WhatsApp float */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(37,211,102,.45);transition:.25s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:560px){section{padding:64px 0}.float-card{right:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#">
+      <span class="mono">G</span>
+      <span>
+        <span class="bname">Graziela Lavorato Lima</span><br>
+        <span class="bsub">Ortodontia e Invisalign</span>
+      </span>
+    </a>
+    <nav class="main">
+      <a href="#servicos">Tratamentos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5569993295775?text=Ol%C3%A1%2C%20Dra.%20Graziela.%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Ortodontia e Invisalign · Porto Velho/RO</span>
+      <h1>O sorriso que você sempre quis, com <em>tecnologia</em> e 23 anos de cuidado.</h1>
+      <p class="sub">Alinhadores Invisalign, clareamento e ortodontia digital em Porto Velho.</p>
+      <p>A Dra. Graziela Lavorato Lima cuida de sorrisos com escuta, planejamento digital e uma equipe que acompanha cada etapa do tratamento, do primeiro escaneamento ao sorriso final.</p>
+      <a class="btn" href="https://wa.me/5569993295775?text=Ol%C3%A1%2C%20Dra.%20Graziela.%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Agendar avaliação
+      </a>
+      <p class="micro">Avaliação com escaneamento digital iTero. Sem compromisso.</p>
+      <div class="pills">
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Invisalign Doctor</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>23 anos de consultório</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Porto Velho/RO</span>
+      </div>
+    </div>
+    <div>
+      <div class="logo-tile">
+        <img src="logo-graziela.svg" alt="Dra. Graziela Lavorato Lima Odontologia" width="480" height="480">
+      </div>
+      <p class="logo-cap">Dra. Graziela Lavorato Lima · Odontologia</p>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Seu sorriso merece atenção</span>
+    <h2>Um sorriso alinhado muda <em>tudo</em></h2>
+    <p class="lead">Dentes desalinhados, manchas ou a vontade de sorrir sem se esconder. Antes de qualquer tratamento, é preciso entender o que incomoda e o que pode ser feito.</p>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg></div>
+        <h3>Vergonha de sorrir nas fotos</h3>
+        <p>Quando o sorriso incomoda, a gente sorri menos, esconde a boca e evita as fotos. Um tratamento bem planejado devolve a vontade de sorrir.</p>
+      </div>
+      <div class="dor-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Dentes desalinhados e mordida torta</h3>
+        <p>Apinhamento, espaçamento e mordida desalinhada afetam a estética e a saúde bucal. Os alinhadores movem os dentes com discrição e previsibilidade.</p>
+      </div>
+      <div class="dor-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Medo do aparelho e da demora</h3>
+        <p>Muita gente adia o tratamento por medo do aparelho fixo ou de um processo longo. Com o escaneamento digital, você vê o resultado previsto antes de começar.</p>
+      </div>
+    </div>
+    <div class="center-cta">
+      <a class="btn ghost" href="https://wa.me/5569993295775?text=Ol%C3%A1%2C%20Dra.%20Graziela.%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Conversar sobre o meu sorriso</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <span class="eyebrow">Tratamentos</span>
+    <h2>Ortodontia digital, <em>do início ao fim</em></h2>
+    <p class="lead">Cinco frentes de tratamento, com a Dra. Graziela como referência e uma equipe multidisciplinar em cada etapa.</p>
+    <div class="area-row">
+      <div class="area-num">01</div>
+      <div>
+        <h3>Alinhadores Invisalign</h3>
+        <div class="tags"><span class="tag">Invisalign Doctor</span><span class="tag">Alinhadores transparentes</span><span class="tag">Adultos e adolescentes</span><span class="tag">Previsibilidade digital</span></div>
+      </div>
+      <p class="desc">O tratamento com alinhadores transparentes, planejado digitalmente e acompanhado de perto, para alinhar os dentes com discrição e conforto.</p>
+    </div>
+    <div class="area-row">
+      <div class="area-num">02</div>
+      <div>
+        <h3>Clareamento dental</h3>
+        <div class="tags"><span class="tag">Clareamento</span><span class="tag">Sorriso mais branco</span><span class="tag">Acompanhamento profissional</span></div>
+      </div>
+      <p class="desc">Clareamento feito com segurança e acompanhamento profissional, para um sorriso mais branco sem agredir os dentes.</p>
+    </div>
+    <div class="area-row">
+      <div class="area-num">03</div>
+      <div>
+        <h3>Escaneamento digital iTero</h3>
+        <div class="tags"><span class="tag">Scanner iTero</span><span class="tag">Sem moldagem</span><span class="tag">Simulação do resultado</span></div>
+      </div>
+      <p class="desc">O escaneamento digital substitui a moldagem tradicional e mostra, em 3D, como o seu sorriso pode ficar antes mesmo de o tratamento começar.</p>
+    </div>
+    <div class="area-row">
+      <div class="area-num">04</div>
+      <div>
+        <h3>Ortodontia</h3>
+        <div class="tags"><span class="tag">Aparelhos ortodônticos</span><span class="tag">Correção da mordida</span><span class="tag">Todas as idades</span></div>
+      </div>
+      <p class="desc">Tratamento ortodôntico completo, com a correção do alinhamento e da mordida, para crianças, adolescentes e adultos.</p>
+    </div>
+    <div class="area-row">
+      <div class="area-num">05</div>
+      <div>
+        <h3>Primeira avaliação</h3>
+        <div class="tags"><span class="tag">Avaliação completa</span><span class="tag">Plano de tratamento</span><span class="tag">Sem compromisso</span></div>
+      </div>
+      <p class="desc">A primeira avaliação é o ponto de partida: escuta, exame e um plano de tratamento claro, com prazos e próximos passos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPANHA DEZEMBRO -->
+<section class="campanha">
+  <div class="wrap">
+    <span class="eyebrow">Campanha de dezembro</span>
+    <h2>Comece <em>janeiro</em> com o primeiro alinhador</h2>
+    <p class="quote">Quem escaneia em dezembro começa janeiro com o primeiro alinhador</p>
+    <p class="qsub">Agende o seu escaneamento iTero em dezembro e inicie o ano com o tratamento em andamento.</p>
+    <a class="btn" href="https://wa.me/5569993295775?text=Ol%C3%A1%2C%20Dra.%20Graziela.%20Quero%20agendar%20meu%20escaneamento%20em%20dezembro." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Agendar meu escaneamento
+    </a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="photo-zone">
+      <div class="arch">
+        <img src="foto-graziela.svg" alt="Dra. Graziela Lavorato Lima, ortodontista em Porto Velho/RO" width="500" height="625">
+      </div>
+      <div class="float-card">
+        <span class="big">23 anos</span>
+        <span class="small">de consultório<br>em Porto Velho</span>
+      </div>
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow">Sobre</span>
+      <h2>23 anos cuidando de <em>sorrisos</em> em Porto Velho</h2>
+      <p>A Dra. <strong>Graziela Lavorato Lima</strong> é ortodontista, Invisalign Doctor, e cuida de sorrisos em Porto Velho há 23 anos. O consultório dela une tecnologia digital e atendimento humano, com uma equipe multidisciplinar que acompanha o paciente em todas as etapas do tratamento.</p>
+      <p>Mesmo com toda a evolução da odontologia, o valor central do consultório nunca mudou: <strong>tratar cada paciente pelo nome, e não pelo número da ficha</strong>. Escutar, entender o que o paciente espera e caminhar junto até que ele se reconheça no espelho.</p>
+      <p>Alinhadores Invisalign, clareamento e ortodontia digital com scanner iTero são conduzidos com planejamento claro, prazos explicados e o conforto de um ambiente pensado para o paciente se sentir bem antes mesmo de sentar na cadeira.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Invisalign Doctor, com planejamento digital do tratamento</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Scanner iTero: escaneamento 3D sem moldagem</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Equipe multidisciplinar em cada etapa do tratamento</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Atendimento pelo nome, com escuta e acompanhamento</li>
+      </ul>
+      <a class="btn ghost" href="https://wa.me/5569993295775?text=Ol%C3%A1%2C%20Dra.%20Graziela.%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar uma avaliação</a>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="dif">
+  <div class="wrap">
+    <span class="eyebrow">Diferenciais</span>
+    <h2>Por que tratar com a <em>Dra. Graziela</em></h2>
+    <p class="lead">A forma de conduzir cada tratamento faz diferença no resultado e na experiência do paciente.</p>
+    <div class="dif-grid">
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Invisalign Doctor</h3>
+        <p>Certificação Invisalign Doctor e experiência em alinhadores, com planejamento digital de cada caso.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+        <h3>Scanner iTero</h3>
+        <p>Escaneamento 3D sem moldagem, com simulação do resultado antes de o tratamento começar.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg></div>
+        <h3>23 anos de consultório</h3>
+        <p>Mais de duas décadas de experiência em ortodontia, com a confiança de quem acompanha gerações de pacientes.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Equipe multidisciplinar</h3>
+        <p>Uma equipe que trabalha junta em cada etapa, com atendimento pelo nome e acompanhamento de perto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Começar é <em>simples</em></h2>
+    <p class="lead">Cinco passos, do primeiro contato ao sorriso final.</p>
+    <div class="passos-grid">
+      <div class="passo">
+        <div class="num">1</div>
+        <h3>Contato inicial</h3>
+        <p>Envie uma mensagem no WhatsApp e conte o que você quer melhorar no seu sorriso.</p>
+      </div>
+      <div class="passo">
+        <div class="num">2</div>
+        <h3>Avaliação e escaneamento</h3>
+        <p>A avaliação é presencial no consultório, com escaneamento digital iTero em 3D.</p>
+      </div>
+      <div class="passo">
+        <div class="num">3</div>
+        <h3>Plano de tratamento</h3>
+        <p>Você vê a simulação do resultado e recebe o plano com prazos e próximos passos.</p>
+      </div>
+      <div class="passo">
+        <div class="num">4</div>
+        <h3>Início do tratamento</h3>
+        <p>Com o plano aprovado, o tratamento começa: alinhadores, clareamento ou ortodontia.</p>
+      </div>
+      <div class="passo">
+        <div class="num">5</div>
+        <h3>Acompanhamento</h3>
+        <p>A equipe acompanha cada etapa até o desfecho, com você informada em cada fase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="wrap">
+    <h2>Dê hoje o primeiro passo para <em>o seu novo sorriso</em></h2>
+    <p class="lead">Uma avaliação inicial, sem compromisso, é suficiente para entender o seu caso e os próximos passos.</p>
+    <a class="btn" href="https://wa.me/5569993295775?text=Ol%C3%A1%2C%20Dra.%20Graziela.%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Falar com a Dra. Graziela
+    </a>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <span class="eyebrow">Contato</span>
+    <h2>Marque a sua <em>avaliação</em></h2>
+    <p class="lead">Escreva pelo formulário e a mensagem chega direto no WhatsApp do consultório, pronta para enviar.</p>
+    <div class="cont-grid">
+      <div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <h4>Endereço</h4>
+            <p>Av. Rio Madeira, 2814, Embratel, Porto Velho/RO, 76820-408</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div>
+            <h4>Horário</h4>
+            <p>09h às 18h</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18.5h2"/></svg></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/5569993295775" target="_blank" rel="noopener">+55 69 99329-5775</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+          <div>
+            <h4>E-mail</h4>
+            <a href="mailto:consultoriodrgrazielalavorato@gmail.com">consultoriodrgrazielalavorato@gmail.com</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></svg></div>
+          <div>
+            <h4>Instagram</h4>
+            <a href="https://www.instagram.com/dragrazilavorato/" target="_blank" rel="noopener">@dragrazilavorato</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/></svg></div>
+          <div>
+            <h4>Registro profissional</h4>
+            <p>CRO 992</p>
+          </div>
+        </div>
+      </div>
+      <form id="waForm" novalidate>
+        <h3>Peça a sua avaliação</h3>
+        <p class="fsub">Preencha os dados e você será redirecionada para o WhatsApp com a mensagem pronta.</p>
+        <label for="f-nome">Nome</label>
+        <input id="f-nome" name="nome" type="text" placeholder="Seu nome" required>
+        <label for="f-tel">Telefone</label>
+        <input id="f-tel" name="telefone" type="tel" placeholder="Seu número de telefone">
+        <label for="f-area">Assunto</label>
+        <select id="f-area" name="area">
+          <option value="Alinhadores Invisalign">Alinhadores Invisalign</option>
+          <option value="Clareamento dental">Clareamento dental</option>
+          <option value="Escaneamento digital iTero">Escaneamento digital iTero</option>
+          <option value="Ortodontia">Ortodontia</option>
+          <option value="Primeira avaliação">Primeira avaliação</option>
+          <option value="Outro assunto">Outro assunto</option>
+        </select>
+        <label for="f-msg">Mensagem</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Descreva brevemente o que você quer melhorar no seu sorriso"></textarea>
+        <button class="btn" type="submit">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+        <p class="fnote">A mensagem é montada automaticamente e enviada por você, a partir do seu WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fname">Graziela Lavorato Lima</div>
+        <p>Ortodontia e Invisalign em Porto Velho/RO. Tecnologia digital e atendimento humano, com 23 anos de consultório.</p>
+      </div>
+      <div class="fcol">
+        <h5>Navegação</h5>
+        <a href="#servicos">Tratamentos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="fcol">
+        <h5>Contato</h5>
+        <span>Av. Rio Madeira, 2814, Embratel, Porto Velho/RO</span>
+        <a href="https://wa.me/5569993295775" target="_blank" rel="noopener">WhatsApp · +55 69 99329-5775</a>
+        <a href="https://www.instagram.com/dragrazilavorato/" target="_blank" rel="noopener">Instagram · @dragrazilavorato</a>
+      </div>
+    </div>
+    <div class="fbase">
+      <span>© 2026 Graziela Lavorato Lima · CRO 992</span>
+      <span>Porto Velho · Rondônia</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5569993295775?text=Ol%C3%A1%2C%20Dra.%20Graziela.%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+document.getElementById('waForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var nome = document.getElementById('f-nome').value.trim();
+  var tel = document.getElementById('f-tel').value.trim();
+  var area = document.getElementById('f-area').value;
+  var msg = document.getElementById('f-msg').value.trim();
+  if (!nome) {
+    document.getElementById('f-nome').focus();
+    return;
+  }
+  var linhas = ['Olá, Dra. Graziela. Meu nome é ' + nome + '.', 'Assunto: ' + area + '.'];
+  if (tel) { linhas.push('Meu telefone é ' + tel + '.'); }
+  if (msg) { linhas.push(msg); }
+  linhas.push('Aguardo seu contato. Obrigada.');
+  var texto = encodeURIComponent(linhas.join('\n'));
+  window.open('https://wa.me/5569993295775?text=' + texto, '_blank');
+});
+</script>
+
+</body>
+</html>
